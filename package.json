@@ -4,7 +4,8 @@
   "private": true,
   "description": "Reproduction: ClientPool zombie client death spiral after gRPC transition",
   "scripts": {
-    "repro": "node reproduce.js"
+    "repro": "node reproduce.js",
+    "test:pool": "node test-pool-internals.js"
   },
   "dependencies": {
     "@google-cloud/firestore": "^7.11.0"
