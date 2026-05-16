@@ -1,0 +1,12 @@
+{
+  "name": "firestore-clientpool-zombie-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproduction: ClientPool zombie client death spiral after gRPC transition",
+  "scripts": {
+    "repro": "node reproduce.js"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.11.0"
+  }
+}
